@@ -1,0 +1,6 @@
+{
+  "name": "Portal de Empleo",
+  "description": "Una plataforma interactiva y fácil de usar para buscar empleo, crear currículums y publicar ofertas de trabajo tanto para empleados como para empresas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
